@@ -1,0 +1,14 @@
+C:\Users\omarm\source\repos\ev task 7\ev task 7\obj\Debug\net10.0\ev task 7..GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\omarm\source\repos\ev task 7\ev task 7\obj\Debug\net10.0\ev task 7..AssemblyInfoInputs.cache
+C:\Users\omarm\source\repos\ev task 7\ev task 7\obj\Debug\net10.0\ev task 7..AssemblyInfo.cs
+C:\Users\omarm\source\repos\ev task 7\ev task 7\obj\Debug\net10.0\ev task 7..csproj.CoreCompileInputs.cache
+C:\Users\omarm\source\repos\ev task 7\ev task 7\bin\Debug\net10.0\ev task 7..exe
+C:\Users\omarm\source\repos\ev task 7\ev task 7\bin\Debug\net10.0\ev task 7..deps.json
+C:\Users\omarm\source\repos\ev task 7\ev task 7\bin\Debug\net10.0\ev task 7..runtimeconfig.json
+C:\Users\omarm\source\repos\ev task 7\ev task 7\bin\Debug\net10.0\ev task 7..dll
+C:\Users\omarm\source\repos\ev task 7\ev task 7\bin\Debug\net10.0\ev task 7..pdb
+C:\Users\omarm\source\repos\ev task 7\ev task 7\obj\Debug\net10.0\ev task 7..dll
+C:\Users\omarm\source\repos\ev task 7\ev task 7\obj\Debug\net10.0\refint\ev task 7..dll
+C:\Users\omarm\source\repos\ev task 7\ev task 7\obj\Debug\net10.0\ev task 7..pdb
+C:\Users\omarm\source\repos\ev task 7\ev task 7\obj\Debug\net10.0\ev task 7..genruntimeconfig.cache
+C:\Users\omarm\source\repos\ev task 7\ev task 7\obj\Debug\net10.0\ref\ev task 7..dll
